@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: pacman-game
+    env: python
+    plan: free
+    rootDir: pacman_flask
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    autoDeploy: true
